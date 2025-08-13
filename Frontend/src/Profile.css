@@ -1,0 +1,92 @@
+/* Profile modal styling, reusing App.css theme */
+@import './App.css';
+
+.profile-modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 22, 40, 0.85);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-modal {
+  background: rgba(30, 32, 54, 0.97);
+  border-radius: 2rem;
+  box-shadow: 0 0 40px 10px #7f7fd555, 0 0 0 1px #b6e0fe33;
+  padding: 2.5rem 3.5rem 2.5rem 3.5rem;
+  min-width: 420px;
+  max-width: 520px;
+  text-align: left;
+  position: relative;
+}
+
+.profile-detail {
+  color: #b6e0fe;
+  margin-bottom: 0.7em;
+  font-size: 1.1em;
+}
+
+.profile-form label {
+  display: block;
+  margin-bottom: 1.2em;
+  color: #e0e6ff;
+  font-size: 1.08em;
+}
+
+.profile-form input, .profile-form select, .profile-form textarea {
+  margin-left: 0.5em;
+  border-radius: 0.7em;
+  border: none;
+  padding: 0.4em 1em;
+  background: #23243a;
+  color: #e0e6ff;
+  font-size: 1em;
+  box-shadow: 0 0 0 1px #7f7fd5cc;
+  outline: none;
+  transition: box-shadow 0.2s;
+  margin-top: 0.3em;
+}
+.profile-back-arrow {
+  position: absolute;
+  left: 18px;
+  top: 18px;
+  cursor: pointer;
+  z-index: 10;
+  background: none;
+  border-radius: 50%;
+  padding: 2px;
+  transition: background 0.2s;
+}
+.profile-back-arrow:hover {
+  background: #23243a44;
+}
+
+.profile-form input:focus {
+  box-shadow: 0 0 0 2px #b6e0fecc, 0 0 8px #7f7fd5cc;
+}
+
+.profile-missing {
+  color: #888;
+  font-style: italic;
+}
+
+.profile-logout {
+  margin-top: 2em;
+  background: linear-gradient(90deg, #b6e0fe 0%, #7f7fd5 100%);
+  color: #23243a;
+  font-weight: bold;
+  border: none;
+  border-radius: 1.2em;
+  padding: 0.7em 2em;
+  font-size: 1.1em;
+  box-shadow: 0 0 16px 2px #b6e0fe88;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.profile-logout:hover {
+  background: linear-gradient(90deg, #7f7fd5 0%, #b6e0fe 100%);
+  box-shadow: 0 0 24px 4px #b6e0fecc;
+}
